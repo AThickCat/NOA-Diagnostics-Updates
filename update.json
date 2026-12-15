@@ -3,10 +3,10 @@
   "enabled": true,
   "packageName": "com.noa.diagnostics",
   "release": {
-    "versionCode": 24,
-    "versionName": "0.7.3",
-    "apkUrl": "https://github.com/AThickCat/NOA-Diagnostics-Updates/releases/download/v0.7.3/NOA-Diagnostics.apk",
-    "sha256": "5b41ed4a1fed0b90a8d1785e8de1788b1e36080d981cbc8e5dc27da069ba9a4d",
-    "changelog": "Neues NOA Diagnostics App-Icon mit silbernem N und blauem Sechseck. Adaptive und runde Launcher-Icons."
+    "versionCode": 25,
+    "versionName": "0.7.4",
+    "apkUrl": "https://github.com/AThickCat/NOA-Diagnostics-Updates/releases/download/v0.7.4/NOA-Diagnostics.apk",
+    "sha256": "1dd7ed5c4e170b89a6a142d74c1a36c73e4a911b97f54ac30e6e539de7519bcc",
+    "changelog": "Harmonisiertes App-Icon, dunkler NOA-Startbildschirm mit weichem Übergang, verbesserte Update-Erkennung über GitHub Raw und API sowie Serverinformationen."
   }
 }
