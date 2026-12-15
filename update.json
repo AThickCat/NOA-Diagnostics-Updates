@@ -3,10 +3,10 @@
   "enabled": true,
   "packageName": "com.noa.diagnostics",
   "release": {
-    "versionCode": 22,
-    "versionName": "0.7.1",
-    "apkUrl": "https://github.com/AThickCat/NOA-Diagnostics-Updates/releases/download/v0.7.1/NOA-Diagnostics.apk",
-    "sha256": "e4eeeceea9fd9de9fcbb15ece49cffedea44958e06eb36c2304943fa477336cc",
-    "changelog": "Erster In-App-Update-Test."
+    "versionCode": 23,
+    "versionName": "0.7.2",
+    "apkUrl": "https://github.com/AThickCat/NOA-Diagnostics-Updates/releases/download/v0.7.2/NOA-Diagnostics.apk",
+    "sha256": "ac6156b1ed61c3dcc2927c281e8765a7a1b84ee115a498a6103de2edb2928155",
+    "changelog": "Überarbeitetes Update-Menü, Download in MB, Sicherheitsverbesserungen, Supportpakete und Logging-Statistik."
   }
 }
