@@ -3,10 +3,10 @@
   "enabled": true,
   "packageName": "com.noa.diagnostics",
   "release": {
-    "versionCode": 26,
-    "versionName": "0.7.5",
-    "apkUrl": "https://github.com/AThickCat/NOA-Diagnostics-Updates/releases/download/v0.7.5/NOA-Diagnostics.apk",
-    "sha256": "e7aaf71d3705beef1b59b7d05a575f0db1be0caf103b6545b5341ebda0106141",
-    "changelog": "Verbesserte Update-Fehlerdiagnose, explizite HTTP-Statusmeldungen, getestete Auswahl der Update-Quellen und unabhängige öffentliche Release-Kontrollen."
+    "versionCode": 27,
+    "versionName": "0.8.0",
+    "apkUrl": "https://github.com/AThickCat/NOA-Diagnostics-Updates/releases/download/v0.8.0/NOA-Diagnostics.apk",
+    "sha256": "3632d6e4f998c8812a68a23e6e0f44b964f64138876275d048ff7f569c9a7772",
+    "changelog": "Erweiterte lesende Adapter- und Protokollprüfung, CAN-Antworterkennung und serialisierte Diagnoseabfragen. Erste Testversion für Mercedes und Hyundai."
   }
 }
