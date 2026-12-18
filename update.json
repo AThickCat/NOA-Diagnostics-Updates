@@ -3,10 +3,10 @@
   "enabled": true,
   "packageName": "com.noa.diagnostics",
   "release": {
-    "versionCode": 27,
-    "versionName": "0.8.0",
-    "apkUrl": "https://github.com/AThickCat/NOA-Diagnostics-Updates/releases/download/v0.8.0/NOA-Diagnostics.apk",
-    "sha256": "3632d6e4f998c8812a68a23e6e0f44b964f64138876275d048ff7f569c9a7772",
-    "changelog": "Erweiterte lesende Adapter- und Protokollprüfung, CAN-Antworterkennung und serialisierte Diagnoseabfragen. Erste Testversion für Mercedes und Hyundai."
+    "versionCode": 28,
+    "versionName": "0.8.1",
+    "apkUrl": "https://github.com/AThickCat/NOA-Diagnostics-Updates/releases/download/v0.8.1/NOA-Diagnostics.apk",
+    "sha256": "072eb410bced1115b1bb84f81b026857d06c4d8ad98dd05fe4cbe0698310315e",
+    "changelog": "Entwicklungstest: Der Protokollcheck läuft als zusammenhängende Abfrage. Neue Logging-Profile erkennen einen einzelnen CAN-Teilnehmer auch bei anderer Antwort-ID; gespeicherte Quellen bleiben erhalten. Getrennte Messwerte und Antwortreihenfolgen mit W212- und i30-Testdaten geprüft."
   }
 }
